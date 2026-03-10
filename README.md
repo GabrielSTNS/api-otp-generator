@@ -13,8 +13,6 @@ O projeto simula um fluxo básico de verificação utilizado em sistemas de aute
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Nodemon](https://img.shields.io/badge/Nodemon-76D04B?style=for-the-badge&logo=nodemon&logoColor=white)
 
-💡 Dica final de portfólio:
-
 ---
 
 # 📂 Estrutura do projeto
